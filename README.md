@@ -1,5 +1,9 @@
 # Codex Skills Pack
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Skills](https://img.shields.io/badge/skills-7-blue)](#full-skill-list)
+[![Beginner Friendly](https://img.shields.io/badge/beginner-friendly-2ea44f)](#who-this-is-for)
+
 Portable workflow skills for Codex.
 
 This repository helps Codex work in a more structured and useful way across many different projects.
@@ -71,6 +75,52 @@ Use $skeptic to check whether this plan really matches the repo.
 You do not need to adopt the whole pack at once.
 
 Start with one skill that solves the problem you have right now.
+
+## Example Prompts
+
+You can use prompts like these directly:
+
+### Understand a repo
+
+```text
+Use $project-knowledge on this repository.
+Create a compact project knowledge base that explains what this project does, how it is structured, and how it runs.
+```
+
+### Write a project snapshot
+
+```text
+Use $project-status to write a current-state snapshot for this repository.
+Focus on what works, what is incomplete, what is actually true on disk, and what should happen next.
+```
+
+### Plan a feature before coding
+
+```text
+Use $user-spec-planning to turn this feature idea into a clear spec.
+Ask focused questions where needed and write the result to work/<feature>/user-spec.md.
+```
+
+### Turn a feature spec into a build plan
+
+```text
+Use $tech-spec-planning on the approved user spec for this feature.
+Create a technical plan with architecture decisions, risks, tests, and implementation tasks.
+```
+
+### Review changes properly
+
+```text
+Use $code-reviewing to review these changes.
+Find real bugs, regression risks, missing tests, and cross-file mismatches.
+```
+
+### Check a plan against the real repo
+
+```text
+Use $skeptic to verify this plan against the repository.
+Check whether the referenced files, functions, and dependencies are real.
+```
 
 ## Best First Skills
 
@@ -215,6 +265,18 @@ Typical output:
 - bounded work split
 - clearer ownership and verification
 
+## Examples
+
+The [`examples/`](./examples/) folder contains short prompt examples for:
+
+- [project-knowledge](./examples/project-knowledge.md)
+- [project-status](./examples/project-status.md)
+- [user-spec-planning](./examples/user-spec-planning.md)
+- [tech-spec-planning](./examples/tech-spec-planning.md)
+- [code-reviewing](./examples/code-reviewing.md)
+- [skeptic](./examples/skeptic.md)
+- [compound-delivery](./examples/compound-delivery.md)
+
 ## Suggested Order For Beginners
 
 If you are just getting started:
@@ -242,6 +304,11 @@ Each skill lives in its own folder:
 - `SKILL.md` contains the main instructions
 - `references/` contains optional deeper guidance
 - `agents/openai.yaml` contains Codex UI metadata
+
+Other repository files:
+
+- `examples/` contains short usage examples
+- `CONTRIBUTING.md` explains what kinds of additions belong here
 
 ## Philosophy
 
