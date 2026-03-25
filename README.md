@@ -1,255 +1,30 @@
 # Codex Skills Pack
 
-Reusable workflow skills for Codex.
+Portable workflow skills for Codex.
 
-This repository is a portable skills pack for people who build software with Codex and want more structure, clearer outputs, and fewer low-quality iterations.
+This repository helps Codex work in a more structured and useful way across many different projects.
 
-## Quick Start
+Instead of reinventing prompts every time, you can give Codex reusable skills for:
 
-Copy any skill folder from this repository into your local Codex skills directory:
-
-- `~/.codex/skills/`
-
-Then use the skill by name in your prompt, for example:
-
-- `$project-knowledge`
-- `$project-status`
-- `$user-spec-planning`
-- `$code-reviewing`
-
-You do not need to use every skill. Start with one that solves the problem you have right now.
-
-These skills are:
-
-- project-agnostic
-- stack-agnostic
-- useful across many repos
-- written in plain language first
-
-They are not tied to one project, one framework, or one programming language.
-
-## How To Think About These Skills
-
-A skill is not extra documentation.
-
-A skill is a reusable work pattern:
-
-- when to use it
-- what problem it solves
-- what output it should produce
-- what quality checks it should apply
-
-Good skills reduce vague work.
-
-They help Codex turn:
-
-- messy repos into clear project docs
-- vague ideas into clear specs
-- coding into reviewable execution
-- plausible plans into reality-checked plans
-
-## What You Get
-
-With this pack, Codex gets reusable workflows for:
-
-- documenting a codebase
-- writing project status snapshots
+- understanding a repository
+- documenting a project
 - clarifying feature requirements
 - planning implementation
-- reviewing code changes
-- checking plans against the real repo
-- splitting large tasks into parallel work
-
-This is useful when you do not want to reinvent your prompting style on every task.
+- reviewing code properly
+- checking plans against the real codebase
+- splitting large work into cleaner parallel parts
 
 ## Why This Exists
 
-Most people using coding agents fall into one of two traps:
-
-- they prompt from scratch every time
-- they invent process that is too vague to repeat
-
-This pack exists to give Codex reusable patterns that stay understandable to a human.
-
-The focus is practical:
-
-- clearer planning
-- clearer documentation
-- better reviews
-- fewer fake assumptions
-
-## Who This Is For
-
-This pack is useful if you are:
-
-- a beginner coder who wants more structure
-- an indie builder working across many different repos
-- a solo developer using Codex as a serious work assistant
-- someone who wants repeatable quality, not one-off prompting
-
-It is especially useful for beginners because each skill explains:
-
-- what problem it solves
-- when to use it
-- what output to expect
-- why it is worth using
-
-## Current Skills
-
-### `project-knowledge`
-
-Use this to create a small knowledge base for any project.
-
-It helps answer:
-
-- what is this project
-- how is it built
-- how does it run
-- where are the important moving parts
-
-Typical result:
-
-- `docs/project_knowledge/project.md`
-- `docs/project_knowledge/architecture.md`
-- `docs/project_knowledge/patterns.md`
-- `docs/project_knowledge/deployment.md`
-
-### `project-status`
-
-Use this to generate a current-state snapshot of a project.
-
-It helps answer:
-
-- what already works
-- what is still broken or unfinished
-- what changed recently
-- what should happen next
-
-Typical result:
-
-- `docs/project_status_YYYY-MM-DD.md`
-
-### `compound-delivery`
-
-Use this when work is large and should be split into parallel parts.
-
-It helps answer:
-
-- what should be done locally
-- what can be delegated
-- how to avoid one long confused execution path
-
-Typical result:
-
-- a short execution plan
-- parallel work split into bounded parts
-- clearer ownership and verification
-
-### `user-spec-planning`
-
-Use this before coding when the request is still vague.
-
-It helps answer:
-
-- what exactly should be built
-- what is in scope
-- what counts as done
-
-Typical result:
-
-- `work/<feature>/user-spec.md`
-
-### `tech-spec-planning`
-
-Use this after the feature idea is clear but before coding starts.
-
-It helps answer:
-
-- how the feature should be built
-- what files and systems are involved
-- what risks and tests matter
-
-Typical result:
-
-- `work/<feature>/tech-spec.md`
-
-### `code-reviewing`
-
-Use this after code changes are made.
-
-It helps answer:
-
-- what can break
-- what is weak
-- what tests are missing
-- what assumptions are wrong
-
-Typical result:
-
-- structured review findings with severity, impact, and suggested fixes
-
-### `skeptic`
-
-Use this to check if a plan or review really matches the repo.
-
-It helps answer:
-
-- does this file exist
-- is that function real
-- is this dependency actually present
-- is this plan grounded in the codebase
-
-Typical result:
-
-- a reality-check report that catches invented files, APIs, or assumptions
-
-## Suggested First Use
-
-If you cloned this pack and want one quick win, start with:
-
-1. `project-knowledge` on a repo with weak docs
-2. `project-status` to get a current-state snapshot
-3. `code-reviewing` on a real diff
-
-That gives the fastest proof that the pack is useful.
-
-## Suggested Order For Beginners
-
-If you are just starting, use them in this order:
-
-1. `project-knowledge`
-2. `project-status`
-3. `user-spec-planning`
-4. `tech-spec-planning`
-5. `code-reviewing`
-6. `skeptic`
-7. `compound-delivery`
-
-Reason:
-
-- first understand the project
-- then understand its current state
-- then plan work
-- then review work
-- then scale up to larger delegated workflows
-
-## Repository Layout
-
-Each skill lives in its own folder:
-
-- `SKILL.md` contains the main instructions
-- `references/` contains optional deeper guidance
-- `agents/openai.yaml` contains UI metadata for Codex
-
-## License
-
-MIT
-
-## Philosophy
-
-This pack is based on a simple idea:
-
-Codex works better when reusable quality patterns live outside one-off prompts.
+Coding-agent work usually breaks in the same places:
+
+- the project context is unclear
+- requirements are vague
+- implementation starts too early
+- reviews are shallow
+- plans sound good but do not match the repo
+
+This pack exists to reduce that.
 
 The goal is not more process for its own sake.
 
@@ -260,3 +35,224 @@ The goal is:
 - better planning
 - stronger review
 - more reliable execution
+
+## Who This Is For
+
+This repository is useful for:
+
+- beginners who want more structure
+- solo developers using Codex seriously
+- builders working across many unrelated repos
+- anyone who wants repeatable quality instead of one-off prompting
+
+The pack is written in plain language first, so each skill tries to answer:
+
+- what it does
+- when to use it
+- why it helps
+- what output you should expect
+
+## Quick Start
+
+Copy any skill folder from this repository into:
+
+- `~/.codex/skills/`
+
+Then call it in your prompt:
+
+```text
+Use $project-knowledge on this repository.
+Use $project-status to write a current-state snapshot.
+Use $user-spec-planning to turn this feature idea into a clear spec.
+Use $code-reviewing to review these changes.
+Use $skeptic to check whether this plan really matches the repo.
+```
+
+You do not need to adopt the whole pack at once.
+
+Start with one skill that solves the problem you have right now.
+
+## Best First Skills
+
+If you are opening this repository for the first time, start with these three:
+
+### `project-knowledge`
+
+Use this when a repo is under-documented or hard to understand.
+
+It helps create a small knowledge base for the project:
+
+- what the project does
+- how it is built
+- how it runs
+- where the important moving parts are
+
+Typical output:
+
+- `docs/project_knowledge/project.md`
+- `docs/project_knowledge/architecture.md`
+- `docs/project_knowledge/patterns.md`
+- `docs/project_knowledge/deployment.md`
+
+### `project-status`
+
+Use this when you need a clean snapshot of the current state of a project.
+
+It helps answer:
+
+- what already works
+- what is broken or incomplete
+- what changed recently
+- what should happen next
+
+Typical output:
+
+- `docs/project_status_YYYY-MM-DD.md`
+
+### `code-reviewing`
+
+Use this after code changes are made.
+
+It helps find:
+
+- bugs
+- regressions
+- weak assumptions
+- missing tests
+- cross-file mismatches
+
+Typical output:
+
+- structured findings with severity, impact, and suggested fixes
+
+## Full Skill List
+
+### `project-knowledge`
+
+Create a durable project knowledge base.
+
+Best for:
+
+- new repos
+- inherited repos
+- messy repos with weak docs
+
+### `project-status`
+
+Write a readable current-state project snapshot.
+
+Best for:
+
+- handoffs
+- progress tracking
+- “what is actually true right now?” moments
+
+### `user-spec-planning`
+
+Turn a vague feature idea into a clear user-facing spec before coding starts.
+
+Best for:
+
+- feature planning
+- scoping bugfixes
+- making acceptance criteria explicit
+
+Typical output:
+
+- `work/<feature>/user-spec.md`
+
+### `tech-spec-planning`
+
+Turn an approved feature spec into a technical implementation plan.
+
+Best for:
+
+- architecture decisions
+- implementation planning
+- test and risk planning
+
+Typical output:
+
+- `work/<feature>/tech-spec.md`
+
+### `code-reviewing`
+
+Review code with a bug-first mindset.
+
+Best for:
+
+- PR review
+- pre-merge checks
+- post-implementation quality passes
+
+### `skeptic`
+
+Reality-check a plan, review, or spec against the actual repository.
+
+Best for:
+
+- catching hallucinated files or APIs
+- validating plans before coding
+- reducing “looks plausible” mistakes
+
+Typical output:
+
+- a mismatch report grounded in the repo
+
+### `compound-delivery`
+
+Split large work into cleaner local and delegated parts.
+
+Best for:
+
+- larger multi-step tasks
+- parallel investigation and implementation
+- keeping complex work from turning into one long messy run
+
+Typical output:
+
+- a short execution plan
+- bounded work split
+- clearer ownership and verification
+
+## Suggested Order For Beginners
+
+If you are just getting started:
+
+1. `project-knowledge`
+2. `project-status`
+3. `user-spec-planning`
+4. `tech-spec-planning`
+5. `code-reviewing`
+6. `skeptic`
+7. `compound-delivery`
+
+Why this order:
+
+- first understand the repo
+- then understand its current state
+- then plan work
+- then review work
+- then scale up to more complex execution
+
+## Repository Layout
+
+Each skill lives in its own folder:
+
+- `SKILL.md` contains the main instructions
+- `references/` contains optional deeper guidance
+- `agents/openai.yaml` contains Codex UI metadata
+
+## Philosophy
+
+Codex works better when quality patterns live outside one-off prompts.
+
+This pack is built around a simple idea:
+
+- keep skills reusable
+- keep them understandable
+- keep them useful across many repos
+
+## License
+
+MIT
