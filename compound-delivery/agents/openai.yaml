@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compound Delivery"
+  short_description: "Split large tasks into clean parallel work"
+  default_prompt: "Use $compound-delivery to break this larger task into a clear local path plus bounded delegated work."

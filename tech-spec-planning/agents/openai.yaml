@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tech Spec Planning"
+  short_description: "Turn a feature spec into a build plan"
+  default_prompt: "Use $tech-spec-planning to create a technical implementation plan for this approved feature."

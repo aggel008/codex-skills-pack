@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skeptic"
+  short_description: "Reality-check plans and claims against the repo"
+  default_prompt: "Use $skeptic to verify that this plan or review actually matches the repository."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Status"
+  short_description: "Write a clear current-state project snapshot"
+  default_prompt: "Use $project-status to produce an accurate status snapshot for this repository."

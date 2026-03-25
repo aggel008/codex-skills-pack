@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Knowledge"
+  short_description: "Document what a project is and how it works"
+  default_prompt: "Use $project-knowledge to create or refresh a clear project knowledge base for this repository."

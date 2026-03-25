@@ -1,0 +1,4 @@
+interface:
+  display_name: "User Spec Planning"
+  short_description: "Turn a vague request into a clear feature spec"
+  default_prompt: "Use $user-spec-planning to turn this rough feature idea into a clear user-facing spec."
